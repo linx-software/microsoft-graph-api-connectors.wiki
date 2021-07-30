@@ -1,1 +1,3 @@
-Welcome to the ms-graph wiki!
+- [Index of implemented requests](https://github.com/linx-software/microsoft-graph-api-connectors/wiki/Function-index)
+- [Solution structure](https://github.com/linx-software/microsoft-graph-api-connectors/wiki/Solution-structure)
+- [Implementation issues and considerations](https://github.com/linx-software/microsoft-graph-api-connectors/wiki/Implementation-issues-and-considerations)
