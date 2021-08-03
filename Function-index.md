@@ -2,7 +2,7 @@ The below operations have been implemented as individual functions in the Linx s
 
 If there are specific Microsoft Graph API operations that you would like to see in the sample, contact support@linx.software.
 
-The index below is organized according to the [Microsoft Graph REST API v1.0 reference](https://docs.microsoft.com/en-us/graph/api/overview?view=graph-rest-1.0) documentation. This structure matches that of the Linx Solution, for more information about the specific organizing of functions and the general Solution Explorer structure, take a look at the [wiki page]().
+The index below is organized according to the [Microsoft Graph REST API v1.0 reference](https://docs.microsoft.com/en-us/graph/api/overview?view=graph-rest-1.0) documentation. This structure matches that of the Linx Solution, for more information about the specific organizing of functions and the general Solution Explorer structure, take a look at the [wiki page](https://github.com/linx-software/microsoft-graph-api-connectors/wiki/Solution-structure).
 
 The index table below contains the name of the request/function in readable format with a link to the Microsoft Graph REST API reference page for each request. A description as well as the permission scopes required to perform each request is also included. For a full list of permission scopes, see the [Microsoft Graph permissions reference](https://docs.microsoft.com/en-us/graph/permissions-reference).
 
