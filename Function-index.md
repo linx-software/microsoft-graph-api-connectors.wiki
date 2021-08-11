@@ -16,8 +16,51 @@ The index table below contains the name of the request/function in readable form
 | Application |  |  |  |
 | [List applications](https://docs.microsoft.com/en-us/graph/api/application-list?view=graph-rest-1.0&tabs=http) | Get the list of applications in this organization.| _Application.Read.All_ | _Application.Read.All , User.Read_|
 
+---
+
+## Sites and Lists 
+
+The SharePoint API in Microsoft Graph supports the following core scenarios:
+
+Access to SharePoint sites, lists, and drives (document libraries)
+Read-only support for site resources (no ability to create new sites)
+Read-write support for lists, listItems, and driveItems
+Address resources by SharePoint ID, URL, or relative path.
+
+The SharePoint API exposes three major resource types:
+
+- Site (top-level object)
+- List
+- ListItem
+
+| Operation | Description|  Permissions (Work account) | Permissions (Personal account) |
+| --- | ---  | --- | --- |
+| Sites |  |  |  |
+| [Get a root site](https://docs.microsoft.com/en-us/graph/api/site-get?view=graph-rest-1.0&tabs=http#get-the-tenants-root-site)   | To access the root SharePoint site within a tenant. |  _Sites.ReadWrite.All_ | _Not supported_
+| [Get a site](https://docs.microsoft.com/en-us/graph/api/site-get?view=graph-rest-1.0&tabs=http#request)   | To access a site for a a SiteId. |  _Sites.ReadWrite.All_ | _Not supported_
+| [Get a group team site](https://docs.microsoft.com/en-us/graph/api/site-get?view=graph-rest-1.0&tabs=http#access-a-group-team-site)   | To access the team site for a group. |  _Sites.ReadWrite.All_ | _Not supported_
+| [List subsites](https://docs.microsoft.com/en-us/graph/api/site-list-subsites?view=graph-rest-1.0&tabs=http#http-request)   | Get a collection of subsites defined for a site.|  _Sites.ReadWrite.All_ | _Not supported_
+| [List followed sites](https://docs.microsoft.com/en-us/graph/api/sites-list-followed?view=graph-rest-1.0&tabs=http#http-request)   | List the sites that have been followed by the signed in user.|  _Sites.ReadWrite.All_ | _Not supported_
+| Lists |  |  |  |
+| [Get list by Id](https://docs.microsoft.com/en-us/graph/api/list-get?view=graph-rest-1.0)   |Returns the metadata for a list. |  _Sites.ReadWrite.All_ | _Not supported_
+| [Get list by Title](https://docs.microsoft.com/en-us/graph/api/list-get?view=graph-rest-1.0)   |Returns the metadata for a list. |  _Sites.ReadWrite.All_ | _Not supported_
+| [Get lists](https://docs.microsoft.com/en-us/graph/api/list-list?view=graph-rest-1.0&tabs=http#http-request)   |Returns the metadata for a list. |  _Sites.ReadWrite.All_ | _Not supported_
+| [Create list](https://docs.microsoft.com/en-us/graph/api/list-get?view=graph-rest-1.0)   |Create a new list in a site. |  _Sites.Manage.All_ | _Not supported_
+| List Items |  |  |  |
+| [Get list items](https://docs.microsoft.com/en-us/graph/api/listitem-list?view=graph-rest-1.0&tabs=http#http-request)   |Get the collection of items in a list. |  _Sites.ReadWrite.All_ | _Not supported_
+| [Get list item](https://docs.microsoft.com/en-us/graph/api/listitem-get?view=graph-rest-1.0&tabs=http#http-request)   |Returns the metadata for an item in a list. |  _Sites.ReadWrite.All_ | _Not supported_
+
+
+---
+
 ## Users 
 
+You can use Microsoft Graph to build compelling app experiences based on users, their relationships with other users and groups, and their mail, calendar, and files.
+
+You can access users through Microsoft Graph in two ways:
+
+- By their ID, /users/{id | userPrincipalName}
+- By using the /me alias for the signed-in user, which is the same as /users/{signed-in user's id}
 
 | Operation | Description|  Permissions (Work account) | Permissions (Personal account) |
 | --- | ---  | --- | --- |
